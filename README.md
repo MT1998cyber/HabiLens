@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Figure.png" width="100%" alt="HabiLens">
+  <img src="Figure.png" width="150%" alt="HabiLens">
 </p>
 
 # HabiLens
