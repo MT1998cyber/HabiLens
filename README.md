@@ -11,7 +11,7 @@ The workflow combines hematoma segmentation, habitat assignment, regional radiom
 > **For research demonstration only.** Review the segmentation and habitat overlay before interpreting an estimate. Clinical use, prospective performance and performance at a new, unadapted center require separate evaluation.
 
 - [Source code](https://github.com/MT1998cyber/HabiLens)
-- [Zenodo record](https://zenodo.org/records/24546478)
+- [Zenodo record](https://zenodo.org/records/25745851)
 
 ## 1. Get the files
 
@@ -113,4 +113,4 @@ Pass `--mask .\hematoma_mask.nii.gz` to use a supplied mask.
 
 Run the application on localhost and use only approved de-identified research inputs. Uploaded files and outputs are processed locally. Results can still contain image overlays and case-level clinical or radiomic values, so handle downloads accordingly. The deployment package contains model assets and reference summaries. It omits the study's patient records and CT files.
 
-For academic reuse, cite the associated manuscript, *Non-contrast CT habitat features complement or replace visual signs for predicting hematoma expansion in intracerebral hemorrhage*, and the release used, subject to its license. See the [Zenodo record](https://zenodo.org/records/24546478).
+For academic reuse, cite the associated manuscript, *Non-contrast CT habitat features complement or replace visual signs for predicting hematoma expansion in intracerebral hemorrhage*, and the release used, subject to its license. See the [Zenodo record](https://zenodo.org/records/25745851).
